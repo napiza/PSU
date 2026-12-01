@@ -18,11 +18,11 @@ R6 V_meas N007 18.018k
 R7 V_error V_meas 100k
 R8 V_error V_ref 100k
 C1 V_control N006 4.7n
-R9 I_meas+ N006 100k
+R9 I_meas+ N006 100K
 R V_control N006 1Mega
 X§U2 N008 N007 Vcc+ Vcc- V_meas level1 Avol=1Meg GBW=10Meg Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg ;§pnba In+)In-)V+)V-)OUT
 X§U1 V_error N006 Vcc+ Vcc- V_control level1 Avol=1Meg GBW=10Meg Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg ;§pnba In+)In-)V+)V-)OUT
-C2 NC_01 NC_02 100n
+C2 V_error V_meas 100n
 R11 N002 I_meas+ 10k
 R12 N003 V_meas+ 10k
 R14 I_meas N002 190k
